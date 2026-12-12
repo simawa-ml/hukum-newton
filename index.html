@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SamLab | Hukum Newton</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">Sam<span>Lab.</span></a>
+
+        <nav>
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#pengertian" class="nav-link">Pengertian</a>
+            <a href="#hukum" class="nav-link">Hukum Newton</a>
+            <a href="#simulasi" class="nav-link">Simulasi</a>
+            <a href="#contoh" class="nav-link">Contoh</a>
+            <a href="#kuis" class="nav-link">Kuis</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">PEMBELAJARAN IPAS • KELAS X</span>
+
+            <h1>Mengenal <span>Hukum Newton</span></h1>
+
+            <p>
+                Pelajari bagaimana gaya dan gerak bekerja dalam kehidupan
+                sehari-hari melalui penjelasan dan simulasi interaktif.
+            </p>
+
+            <a href="#pengertian" class="btn-primary">
+                Mulai Belajar →
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <img src="https://images.openai.com/static-rsc-4/XaKhZzGsVbH6x714oTooP8IRCwZ6zrB7yMu1Vs_ICLE_bFa1JY8T8ZEqE8d5Gnux5sZ4W_LwaYZVGoTdmYxdrS2yxNEcpOyJ79b0NyfZUATb07bi5l3gi8X104AqMjNPVU8njV24H2wPB5IfV1McBc_VeHCALTe_zMO74fgPFft3nCBhgMrmYlbYZAAJ9n8o?purpose=fullsize" alt="Ilustrasi fisika">
+        </div>
+    </section>
+
+    <!-- PENGERTIAN -->
+    <section class="section" id="pengertian">
+        <div class="section-heading">
+            <span class="tag">DASAR FISIKA</span>
+            <h2>Apa Itu Hukum Newton?</h2>
+            <p>
+                Dasar untuk memahami hubungan antara gaya dan gerak benda.
+            </p>
+        </div>
+
+        <div class="definition-card">
+            <div>
+                <h3>Hukum Gerak Newton</h3>
+                <p>
+                    Hukum Newton adalah tiga hukum fisika yang menjelaskan
+                    hubungan antara gaya yang bekerja pada suatu benda
+                    dengan gerak benda tersebut.
+                </p>
+                <p>
+                    Hukum ini diperkenalkan oleh ilmuwan Inggris,
+                    <strong>Sir Isaac Newton</strong>.
+                </p>
+            </div>
+
+            <div class="definition-icon">⚙️</div>
+        </div>
+    </section>
+
+    <!-- HUKUM NEWTON -->
+    <section class="section section-dark" id="hukum">
+        <div class="section-heading">
+            <span class="tag">3 HUKUM DASAR</span>
+            <h2>Tiga Hukum Newton</h2>
+            <p>
+                Pilih salah satu hukum untuk melihat penjelasan dan ilustrasinya.
+            </p>
+        </div>
+
+        <div class="law-tabs">
+            <button class="law-tab active" data-law="1">
+                Hukum I
+            </button>
+
+            <button class="law-tab" data-law="2">
+                Hukum II
+            </button>
+
+            <button class="law-tab" data-law="3">
+                Hukum III
+            </button>
+        </div>
+
+        <div class="law-card">
+            <div class="law-image">
+                <img
+                    id="gambarHukum"
+                    src="https://images.openai.com/static-rsc-4/RtnQ4sqsHlo5X8KKY-YYI7oVbFnjjq9cv1pzOyZ2iCnqElc-REc9Bh55lSeqSn-4Wy9QJ8SC8KdAmRM7n391WVN-yGVHt5Ye-SGt2UZU9qiZn0ACAaDp7wT6csQpdMS-OWlBuYKp7tV_BIQ2Re5U2UWnoz_RsGAaB_IdOGRrpXEj0_mPpzE6QVEiivFs6mXm?purpose=fullsize"
+                    alt="Ilustrasi Hukum Newton I"
+                >
+            </div>
+
+            <div class="law-content">
+                <span class="tag" id="nomorHukum">HUKUM PERTAMA</span>
+
+                <h3 id="judulHukum">Hukum Kelembaman</h3>
+
+                <p id="deskripsiHukum">
+                    Benda akan tetap diam atau bergerak lurus beraturan
+                    jika resultan gaya yang bekerja padanya sama dengan nol.
+                </p>
+
+                <div class="formula">
+                    <span id="rumusHukum">ΣF = 0</span>
+                </div>
+
+                <p class="law-example" id="contohHukum">
+                    Contoh: Penumpang terdorong ke depan ketika mobil
+                    mengerem secara mendadak.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULASI -->
+    <section class="section" id="simulasi">
+        <div class="section-heading">
+            <span class="tag">COBA SENDIRI</span>
+            <h2>Simulasi Hukum Newton II</h2>
+            <p>
+                Ubah massa dan gaya untuk melihat perubahan percepatan.
+            </p>
+        </div>
+
+        <div class="simulation-card">
+            <div class="simulation-visual">
+                <div class="simulation-object" id="objek">🛒</div>
+                <p>Ilustrasi troli yang didorong</p>
+            </div>
+
+            <div class="simulation-controls">
+                <div class="control-group">
+                    <label>
+                        Massa benda:
+                        <strong><span id="nilaiMassa">10</span> kg</strong>
+                    </label>
+
+                    <input
+                        type="range"
+                        id="massa"
+                        min="1"
+                        max="50"
+                        value="10"
+                    >
+                </div>
+
+                <div class="control-group">
+                    <label>
+                        Gaya:
+                        <strong><span id="nilaiGaya">20</span> N</strong>
+                    </label>
+
+                    <input
+                        type="range"
+                        id="gaya"
+                        min="1"
+                        max="100"
+                        value="20"
+                    >
+                </div>
+
+                <div class="result-box">
+                    <span>Percepatan benda</span>
+                    <h3><span id="hasil">2.00</span> m/s²</h3>
+                    <p>Rumus: a = F / m</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTOH -->
+    <section class="section section-dark" id="contoh">
+        <div class="section-heading">
+            <span class="tag">DALAM KEHIDUPAN</span>
+            <h2>Contoh Penerapan</h2>
+            <p>
+                Hukum Newton dapat ditemukan dalam berbagai aktivitas sehari-hari.
+            </p>
+        </div>
+
+        <div class="example-grid">
+            <div class="example-card">
+                <img src="https://images.openai.com/static-rsc-4/rjUrEVQkA-nm6sTeZJYbA2g0snTUa8G8GN9LLszEe_hXqEyUWb8qBDcMuCJIF4mueleDIwDlQLfAyBJvNEf1TreZXpPF30ywCSGddYpjtbM2cwcMXRg7j48omIUqljfXkjPVE0w4tJcAh8nQR1sh4rz7bJYjC3PfY-w0WiP2xKw7REPlL6n5dQBWLYR2xsZi?purpose=fullsize" alt="Mobil mengerem">
+                <div class="example-content">
+                    <span>HUKUM I</span>
+                    <h3>Mobil Mengerem</h3>
+                    <p>
+                        Penumpang cenderung bergerak ke depan
+                        ketika mobil berhenti mendadak.
+                    </p>
+                </div>
+            </div>
+
+            <div class="example-card">
+                <img src="https://images.openai.com/static-rsc-4/UdQ2tOWvmstIxZlfJiLfzrDg5WooDkMlM5oXwcyXV7xKFrdlItEyMu8XL4fZ8TypwNfBnFAzHLtuGPhte0RwMjRfYh8e4pBIPj-bsp3NEG0nsyM2bU_21gwQHBy6926umoyIzCZpZRCCvmkkGSAj_8ka74zf-QB5REKOBxSxAO3fM33jhsIcn1ca8tTSIiCf?purpose=fullsize" alt="Troli belanja">
+                <div class="example-content">
+                    <span>HUKUM II</span>
+                    <h3>Mendorong Troli</h3>
+                    <p>
+                        Semakin besar gaya dorong pada massa yang sama,
+                        semakin besar percepatannya.
+                    </p>
+                </div>
+            </div>
+
+            <div class="example-card">
+                <img src="https://images.openai.com/static-rsc-4/8uufTlF30uvLfKiQduCE9Mv_iPw5UnQbUvtyMgOCmbgAV9H2ukQ5lPcSsncmoEYnJUdc2BxnvKYYvKKN6m3X_KEjKc3JY6jPqtnOfJiKQjMOLqPFC_75lAU8RXgCjtj6Bi1yhn_njdmLeNLC86flDZ7eL8qDEPtxqIJlRG84_GdTUsA87xZaytbjDlB3F6Bj?purpose=fullsize" alt="Roket meluncur">
+                <div class="example-content">
+                    <span>HUKUM III</span>
+                    <h3>Roket Meluncur</h3>
+                    <p>
+                        Gas terdorong ke bawah dan roket terdorong
+                        ke arah berlawanan.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KUIS -->
+    <section class="section" id="kuis">
+        <div class="section-heading">
+            <span class="tag">UJI PEMAHAMAN</span>
+            <h2>Kuis Hukum Newton</h2>
+            <p>Jawab pertanyaan berikut untuk menguji pemahamanmu.</p>
+        </div>
+
+        <div class="quiz-card">
+            <span class="quiz-number" id="nomorSoal">PERTANYAAN 1 / 3</span>
+
+            <h3 id="pertanyaan">
+                Hukum Newton I dikenal sebagai hukum apa?
+            </h3>
+
+            <div class="quiz-options" id="pilihan">
+                <button class="option" data-answer="0">Hukum Kelembaman</button>
+                <button class="option" data-answer="1">Hukum Aksi Reaksi</button>
+                <button class="option" data-answer="2">Hukum Percepatan</button>
+            </div>
+
+            <p id="feedback"></p>
+
+            <button class="btn-primary" id="lanjut" disabled>
+                Pertanyaan Berikutnya →
+            </button>
+
+            <div class="quiz-score" id="skor"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>Sam<span>Lab.</span></h2>
+        <p>Belajar Fisika Menjadi Lebih Menarik.</p>
+        <p class="copyright">
+            © 2026 SamLab | Project Pembelajaran IPAS
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
